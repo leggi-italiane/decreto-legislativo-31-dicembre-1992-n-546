@@ -15,7 +15,6 @@
 - [Art. 10. · Le parti](art-010.md)
 - [Art. 11. · Capacita' di stare in giudizio](art-011.md)
 - [Art. 12. · L'assistenza tecnica](art-012.md)
-- [Art. 13. · Assistenza tecnica gratuita](art-013.md)
 - [Art. 14. · Litisconsorzio ed intervento](art-014.md)
 - [Art. 15. · Spese del giudizio](art-015.md)
 - [Art. 16. · Comunicazioni e notificazioni](art-016.md)
