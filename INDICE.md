@@ -3,7 +3,7 @@
 - [premessa](altro/preface.md)
 - [TITOLO I DISPOSIZIONI GENERALI Capo I DEL GIUDICE TRIBUTARIO E SUOI AUSILIARI](altro/chp_I.md)
 - [Art. 1. · Gli organi della giurisdizione tributaria](art-001.md)
-- [Art. 2. · Oggetto della giurisdizione tributaria](art-002.md)
+- [Art. 2.](art-002.md)
 - [Art. 3. · Difetto di giurisdizione](art-003.md)
 - [Art. 4. · Competenza per territorio](art-004.md)
 - [Art. 5. · Incompetenza](art-005.md)
