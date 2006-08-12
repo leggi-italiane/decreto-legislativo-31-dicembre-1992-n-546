@@ -21,7 +21,7 @@
 - [Art. 17. · Luogo delle comunicazioni e notificazioni](art-017.md)
 - [III](altro/chp_III.md)
 - [Art. 18. · Il ricorso](art-018.md)
-- [Art. 19.](art-019.md)
+- [Art. 19. · Atti impugnabili e oggetto del ricorso](art-019.md)
 - [Art. 20. · Proposizione del ricorso](art-020.md)
 - [Art. 21. · Termine per la proposizione del ricorso](art-021.md)
 - [Art. 22. · Costituzione in giudizio del ricorrente](art-022.md)
