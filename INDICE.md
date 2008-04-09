@@ -55,6 +55,7 @@
 - [Art. 46. · Estinzione del giudizio per cessazione della materia del contendere](art-046.md)
 - [Capo II I PROCEDIMENTI CAUTELARE E CONCILIATIVO](altro/chp_VIII.md)
 - [Art. 47. · Sospensione dell'atto impugnato](art-047.md)
+- [Art. 47-bis. · (Sospensione di atti volti al recupero di aiuti di Stato e definizione delle relative controversie).](art-047-bis.md)
 - [Art. 48.](art-048.md)
 - [Capo III LE IMPUGNAZIONI Sezione I Le impugnazioni in generale](altro/chp_IX.md)
 - [Art. 49. · Disposizioni generali applicabili](art-049.md)
