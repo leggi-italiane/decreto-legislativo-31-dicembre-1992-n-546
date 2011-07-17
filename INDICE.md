@@ -19,6 +19,7 @@
 - [Art. 15. · Spese del giudizio](art-015.md)
 - [Art. 16. · Comunicazioni e notificazioni](art-016.md)
 - [Art. 17. · Luogo delle comunicazioni e notificazioni](art-017.md)
+- [Art. 17-bis. · (Il reclamo e la mediazione)](art-017-bis.md)
 - [III](altro/chp_III.md)
 - [Art. 18. · Il ricorso](art-018.md)
 - [Art. 19. · Atti impugnabili e oggetto del ricorso](art-019.md)
