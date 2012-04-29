@@ -84,6 +84,7 @@
 - [Capo IV L'ESECUZIONE DELLE SENTENZE DELLE COMMISSIONI TRIBUTARIE](altro/chp_XIII.md)
 - [Art. 68.](art-068.md)
 - [Art. 69. · Condanna dell'ufficio al rimborso](art-069.md)
+- [Art. 69-bis. · (Aggiornamento degli atti catastali)](art-069-bis.md)
 - [Art. 70. · Giudizio di ottemperanza](art-070.md)
 - [TITOLO III DISPOSIZIONI FINALI E TRANSITORIE](altro/chp_XIV.md)
 - [Art. 71. · Norme abrogate](art-071.md)
