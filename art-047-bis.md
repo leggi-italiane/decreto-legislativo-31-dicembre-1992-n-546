@@ -1,4 +1,4 @@
-## Art. 47-bis. · (Sospensione di atti volti al recupero di aiuti di Stato e definizione delle relative controversie).
+## Art. 47-bis. · Sospensione di atti volti al recupero di aiuti di Stato e definizione delle relative controversie).
 
 1. Qualora sia chiesta in via cautelare la sospensione dell'esecuzione di un atto volto al recupero di aiuti di Stato dichiarati incompatibili in esecuzione di una decisione adottata dalla Commissione europea ai sensi dell'articolo 14 del regolamento (CE) n. 659/1999 del Consiglio, del 22 marzo 1999, di seguito denominata: "decisione di recupero", la Commissione tributaria provinciale puo' concedere la sospensione dell'efficacia del titolo di pagamento conseguente a detta decisione se ricorrono cumulativamente le seguenti condizioni:
 
