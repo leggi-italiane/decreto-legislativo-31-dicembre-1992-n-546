@@ -2,7 +2,7 @@
 
 1. Per le controversie di valore non superiore a ventimila euro, relative ad atti emessi dall'Agenzia delle entrate, chi intende proporre ricorso e' tenuto preliminarmente a presentare reclamo secondo le disposizioni seguenti ed e' esclusa la conciliazione giudiziale di cui all'articolo 48.
 
-2. La presentazione del reclamo e' condizione di procedibilita' del ricorso. In caso di deposito del ricorso prima del decorso del termine di novanta giorni di cui al comma 9, l'Agenzia delle entrate, in sede di rituale costituzione in giudizio, puo' eccepire l'improcedibilita' del ricorso e il presidente, se rileva l'improcedibilita', rinvia la trattazione per consentire la mediazione
+2. La presentazione del reclamo e' condizione di procedibilita' del ricorso. In caso di deposito del ricorso prima del decorso del termine di novanta giorni di cui al comma 9, l'Agenzia delle entrate, in sede di rituale costituzione in giudizio, puo' eccepire l'improcedibilita' del ricorso e il presidente, se rileva l'improcedibilita', rinvia la trattazione per consentire la mediazione.
 
 3. Il valore di cui al comma 1 e' determinato secondo le disposizioni di cui al comma 5 dell'articolo 12.
 
@@ -16,10 +16,10 @@
 
 8. L'organo destinatario, se non intende accogliere il reclamo volto all'annullamento totale o parziale dell'atto, ne' l'eventuale proposta di mediazione, formula d'ufficio una proposta di mediazione avuto riguardo all'eventuale incertezza delle questioni controverse, al grado di sostenibilita' della pretesa e al principio di economicita' dell'azione amministrativa. L'esito del procedimento rileva anche per i contributi previdenziali e assistenziali la cui base imponibile e' riconducibile a quella delle imposte sui redditi.
 
-Sulle somme dovute a titolo di contributi previdenziali e assistenziali non si applicano sanzioni e interessi.Si applicano le disposizioni dell'articolo 48, in quanto compatibili.
+Sulle somme dovute a titolo di contributi previdenziali e assistenziali non si applicano sanzioni e interessi. Si applicano le disposizioni dell'articolo 48, in quanto compatibili.
 
 9. Decorsi novanta giorni senza che sia stato notificato l'accoglimento del reclamo o senza che sia stata conclusa la mediazione, il reclamo produce gli effetti del ricorso. I termini di cui agli articoli 22 e 23 decorrono dalla predetta data. Ai fini del computo del termine di novanta giorni, si applicano le disposizioni sui termini processuali.
 
-9-bis. La riscossione e il pagamento delle somme dovute in base all'atto oggetto di reclamo sono sospesi fino alla data dalla quale decorre il termine di cui all'articolo 22, fermo restando che in assenza di mediazione sono dovuti gli interessi previsti dalle singole leggi d'imposta. La sospensione non si applica nel caso di improcedibilita' di cui al comma 2
+9-bis. La riscossione e il pagamento delle somme dovute in base all'atto oggetto di reclamo sono sospesi fino alla data dalla quale decorre il termine di cui all'articolo 22, fermo restando che in assenza di mediazione sono dovuti gli interessi previsti dalle singole leggi d'imposta. La sospensione non si applica nel caso di improcedibilita' di cui al comma 2.
 
 10. Nelle controversie di cui al comma 1 la parte soccombente e' condannata a rimborsare, in aggiunta alle spese di giudizio, una somma pari al 50 per cento delle spese di giudizio a titolo di rimborso delle spese del procedimento disciplinato dal presente articolo. Nelle medesime controversie, fuori dei casi di soccombenza reciproca, la commissione tributaria, puo' compensare parzialmente o per intero le spese tra le parti solo se ricorrono giusti motivi, esplicitamente indicati nella motivazione, che hanno indotto la parte soccombente a disattendere la proposta di mediazione.
