@@ -82,7 +82,7 @@
 - [Art. 66. · Procedimento](art-066.md)
 - [Art. 67. · Decisione](art-067.md)
 - [Capo IV L'ESECUZIONE DELLE SENTENZE DELLE COMMISSIONI TRIBUTARIE](altro/chp_XIII.md)
-- [Art. 68.](art-068.md)
+- [Art. 68. · Pagamento del tributo in pendenza del processo](art-068.md)
 - [Art. 69. · Condanna dell'ufficio al rimborso](art-069.md)
 - [Art. 69-bis. · (Aggiornamento degli atti catastali)](art-069-bis.md)
 - [Art. 70. · Giudizio di ottemperanza](art-070.md)
