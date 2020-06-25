@@ -2,7 +2,7 @@
 
 1. Per le controversie di valore non superiore a cinquantamila euro, il ricorso produce anche gli effetti di un reclamo e puo' contenere una proposta di mediazione con rideterminazione dell'ammontare della pretesa. Il valore di cui al periodo precedente e' determinato secondo le disposizioni di cui all'articolo 12, comma 2. Le controversie di valore indeterminabile non sono reclamabili, ad eccezione di quelle di cui all'articolo 2, comma 2, primo periodo.
 
-1-bis. Sono esclusi dalla mediazione i tributi costituenti risorse proprie tradizionali di cui all'articolo 2, paragrafo 1, lettera a), della decisione 2014/335/UE, Euratom del Consiglio, del 26 maggio 2014
+1-bis. Sono esclusi dalla mediazione i tributi costituenti risorse proprie tradizionali di cui all'articolo 2, paragrafo 1, lettera a), della decisione 2014/335/UE, Euratom del Consiglio, del 26 maggio 2014.
 
 2. Il ricorso non e' procedibile fino alla scadenza del termine di novanta giorni dalla data di notifica, entro il quale deve essere conclusa la procedura di cui al presente articolo. Si applica la sospensione dei termini processuali nel periodo feriale.
 
