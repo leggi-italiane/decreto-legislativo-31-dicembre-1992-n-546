@@ -2,7 +2,7 @@
 
 1. Le sanzioni amministrative si applicano nella misura del quaranta per cento del minimo previsto dalla legge, in caso di perfezionamento della conciliazione nel corso del primo grado di giudizio e nella misura del cinquanta per cento del minimo previsto dalla legge, in caso di perfezionamento nel corso del secondo grado di giudizio.
 
-2. Il versamento delle somme dovute ovvero, in caso di rateizzazione, della prima rata deve essere effettuato entro venti giorni dalla data di sottoscrizione dell'accordo conciliativo di cui all'articolo 48 o di redazione del processo verbale di cui all'articolo 48-bis.
+2. Il versamento delle somme dovute ovvero, in caso di rateizzazione, della prima rata deve essere effettuato entro venti giorni dalla data di sottoscrizione dell'accordo conciliativo di cui all'articolo 48 o di redazione del processo verbale di cui agli articoli 48-bis e 48-bis.1.
 
 3. In caso di mancato pagamento delle somme dovute o di una delle rate, compresa la prima, entro il termine di pagamento della rata successiva, il competente ufficio provvede all'iscrizione a ruolo delle residue somme dovute a titolo di imposta, interessi e sanzioni, nonche' della sanzione di cui all'articolo 13 del decreto legislativo 18 dicembre 1997, n. 471, aumentata della meta' e applicata sul residuo importo dovuto a titolo di imposta.
 

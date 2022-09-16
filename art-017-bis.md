@@ -22,4 +22,6 @@ L'accordo costituisce titolo per il pagamento delle somme dovute al contribuente
 
 9. Le disposizioni di cui al presente articolo si applicano, in quanto compatibili, anche agli agenti della riscossione ed ai soggetti iscritti nell'albo di cui all'articolo 53 del decreto legislativo 15 dicembre 1997, n. 446.
 
+9-bis. In caso di rigetto del reclamo o di mancato accoglimento della proposta di mediazione formulata ai sensi del comma 5, la soccombenza di una delle parti, in accoglimento delle ragioni gia' espresse in sede di reclamo o mediazione, comporta, per la parte soccombente, la condanna al pagamento delle relative spese di giudizio. Tale condanna puo' rilevare ai fini dell'eventuale responsabilita' amministrativa del funzionario che ha immotivatamente rigettato il reclamo o non accolto la proposta di mediazione
+
 10. Il presente articolo non si applica alle controversie di cui all'articolo 47-bis.
