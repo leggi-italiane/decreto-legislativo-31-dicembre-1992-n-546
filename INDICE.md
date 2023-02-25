@@ -6,7 +6,7 @@
 - [Art. 2.](art-002.md)
 - [Art. 3. · Difetto di giurisdizione](art-003.md)
 - [Art. 4. · Competenza per territorio](art-004.md)
-- [Art. 4-bis. · (Competenza del giudice monocratico).](art-004-bis.md)
+- [Art. 4-bis. · (Competenza del giudice monocratico)](art-004-bis.md)
 - [Art. 5. · Incompetenza](art-005.md)
 - [Art. 6. · Astensione e ricusazione dei componenti delle corti di giustizia tributaria di primo e secondo grado](art-006.md)
 - [Art. 7.](art-007.md)
