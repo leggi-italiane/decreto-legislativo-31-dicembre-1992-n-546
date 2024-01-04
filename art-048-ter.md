@@ -1,6 +1,6 @@
 ## Art. 48-ter. · (Definizione e pagamento delle somme dovute).
 
-1. Le sanzioni amministrative si applicano nella misura del quaranta per cento del minimo previsto dalla legge, in caso di perfezionamento della conciliazione nel corso del primo grado di giudizio e nella misura del cinquanta per cento del minimo previsto dalla legge, in caso di perfezionamento nel corso del secondo grado di giudizio.
+1. Le sanzioni amministrative si applicano nella misura del quaranta per cento del minimo previsto dalla legge, in caso di perfezionamento della conciliazione nel corso del primo grado di giudizio e nella misura del cinquanta per cento del minimo previsto dalla legge, in caso di perfezionamento nel corso del secondo grado di giudizio e nella misura del sessanta per cento del minimo previsto dalla legge in caso di perfezionamento della conciliazione nel corso del giudizio di Cassazione.
 
 2. Il versamento delle somme dovute ovvero, in caso di rateizzazione, della prima rata deve essere effettuato entro venti giorni dalla data di sottoscrizione dell'accordo conciliativo di cui all'articolo 48 o di redazione del processo verbale di cui agli articoli 48-bis e 48-bis.1.
 

@@ -1,1 +1,1 @@
-## Sezione II L'esame preliminare del ricorso
+## TITOLO II IL PROCESSO Capo I IL PROCEDIMENTO DINANZI ALLA CORTE DI GIUSTIZIA TRIBUTARIA DI PRIMO GRADO Sezione I Introduzione del giudizio

@@ -1,1 +1,1 @@
-## Sezione III La trattazione della controversia
+## Sezione II L'esame preliminare del ricorso

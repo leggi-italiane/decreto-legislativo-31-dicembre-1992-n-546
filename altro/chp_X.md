@@ -1,1 +1,1 @@
-## Sezione II Il giudizio di appello davanti alla corte di giustizia tributaria di secondo grado
+## Capo III LE IMPUGNAZIONI Sezione I Le impugnazioni in generale

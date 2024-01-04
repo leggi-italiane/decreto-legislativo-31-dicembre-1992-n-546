@@ -1,1 +1,1 @@
-## Sezione IV La decisione della controversia
+## Sezione III La trattazione della controversia
