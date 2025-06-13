@@ -78,7 +78,7 @@
 - [Art. 55. · Provvedimenti presidenziali](art-055.md)
 - [Art. 56. · Questioni ed eccezioni non riproposte](art-056.md)
 - [Art. 57. · Domande ed eccezioni nuove](art-057.md)
-- [Art. 58. · (Nuove prove in appello).](art-058.md)
+- [Art. 58. · (Nuove prove in appello)](art-058.md)
 - [Art. 59. · Rimessione alla commissione provinciale](art-059.md)
 - [Art. 60. · Non riproponibilita' dell'appello dichiarato inammissibile](art-060.md)
 - [Art. 61. · Norme applicabili](art-061.md)
