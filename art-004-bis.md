@@ -1,6 +1,6 @@
 ## Art. 4-bis. · (Competenza del giudice monocratico)
 
-1. Le corti di giustizia tributaria di primo grado decidono in composizione monocratica le controversie di valore fino a 5.000 euro. Sono escluse le controversie di valore indeterminabile.
+1. Le corti di giustizia tributaria di primo grado decidono in composizione monocratica le controversie di valore fino a 10.000 euro. Sono escluse le controversie di valore indeterminabile.
 
 2. Per valore della lite si intende quello determinato ai sensi dell'articolo 12, comma 2. Si tiene conto anche dell'imposta virtuale calcolata a seguito delle rettifiche di perdita.
 
