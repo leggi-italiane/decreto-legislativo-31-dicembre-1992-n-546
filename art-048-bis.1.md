@@ -1,13 +1,5 @@
-## Art. 48-bis.1. · (Conciliazione proposta dalla corte di giustizia tributaria)
+## Art. 48-bis.1.
 
-1. La corte di giustizia tributaria, ove possibile, puo' formulare alle parti una proposta conciliativa, avuto riguardo all'oggetto del giudizio e ai precedenti giurisprudenziali.
+Art. 48-bis
 
-2. La proposta puo' essere formulata in udienza o fuori udienza. Se e' formulata fuori udienza, e' comunicata alle parti. Se e' formulata in udienza, e' comunicata alle parti non comparse con la fissazione di una nuova udienza.
-
-3. La causa , se richiesto da una delle parti, puo' essere rinviata alla successiva udienza per il perfezionamento dell'accordo conciliativo. Ove l'accordo non si perfezioni, si procede nella stessa udienza alla trattazione della causa.
-
-4. La conciliazione si perfeziona con la redazione del processo verbale, nel quale sono indicati le somme dovute nonche' i termini e le modalita' di pagamento. Il processo verbale costituisce titolo per la riscossione delle somme dovute all'ente impositore e per il pagamento delle somme dovute al contribuente.
-
-5. Il giudice dichiara con sentenza l'estinzione del giudizio per cessazione della materia del contendere.
-
-6. La proposta di conciliazione non puo' costituire motivo di ricusazione o astensione del giudice.
+PROVVEDIMENTO ABROGATO DAL D.LGS. 14 NOVEMBRE 2024, N. 175, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200
